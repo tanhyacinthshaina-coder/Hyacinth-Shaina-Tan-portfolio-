@@ -1,0 +1,439 @@
+/* ================= BODY ================= */
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(180deg, #0b1d3a, #000814);
+    color: gold;
+    overflow-x: hidden;
+}
+
+/* ================= STAR BACKGROUND ================= */
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.transparenttextures.com/patterns/stardust.png');
+    animation: moveStars 60s linear infinite;
+    z-index: -1;
+}
+
+@keyframes moveStars {
+    from {background-position: 0 0;}
+    to {background-position: 10000px 5000px;}
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    display: none; /* hide all sections by default */
+    padding: 60px 20px;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.section.active {
+    display: block;
+}
+
+h2 {
+    color: #ffd60a;
+    font-size: 35px;
+}
+
+/* ================= HOME IMAGE ================= */
+.home-image img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid gold;
+    box-shadow: 0 0 25px gold;
+    object-fit: cover;
+}
+
+/* ================= HOME BOXES ================= */
+.home-box-container {
+    margin-top: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-box {
+    display: none;
+    background: linear-gradient(145deg, #16213e, #000814);
+    border: 2px solid gold;
+    border-radius: 15px;
+    padding: 20px;
+    color: gold;
+    text-align: justify;
+    font-size: 16px;
+    box-shadow: 0 0 15px gold;
+}
+
+.home-box.active {
+    display: block;
+}
+
+/* ================= BUTTONS ================= */
+.buttons {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.buttons button {
+    padding: 10px 25px;
+    margin: 5px;
+    background: rgb(16, 239, 255);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buttons button:hover {
+    background: #00ccff;
+}
+
+/* ================= SKILLS ================= */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.skill {
+    width: 120px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #91af0c, #16213e);
+    border-radius: 15px;
+    border: 2px solid gold;
+    font-weight: bold;
+    font-size: 18px;
+    color: gold;
+    transition: 0.4s;
+    text-align: center;
+}
+
+.skill:hover {
+    transform: scale(1.1);
+    background: rgb(179, 168, 25);
+    color: black;
+}
+
+/* ================= PROJECTS ================= */
+.project-card {
+    background: rgba(255, 215, 0, 0.1);
+    border: 2px solid gold;
+    margin: 20px auto;
+    padding: 30px;
+    width: 60%;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px gold;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #001d3d;
+}
+.home-image img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid gold;
+    box-shadow: 0 0 25px gold;
+    object-fit: cover;
+}
+.buttons a {
+    text-decoration: none; /* Remove underline from link */
+}
+
+.buttons a button {
+    padding: 10px 25px;
+    margin: 5px;
+    background: rgb(26, 149, 158);
+    color: rgb(245, 241, 13);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px; /* Space between icon and text */
+    
+}
+
+.buttons a button:hover {
+    background: #00ccff;
+    color: white;
+}
+/* Starry background */
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.transparenttextures.com/patterns/stardust.png');
+    animation: moveStars 60s linear infinite;
+    z-index: -1;
+}
+
+/* Night gradient: dark navy fading into cyan at bottom */
+body::before {
+    content: '';
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, #0b1d3a 0%, #000000 100%);
+    z-index: -2; /* behind stars */
+}
+
+@keyframes moveStars {
+    from {background-position: 0 0;}
+    to {background-position: 10000px 5000px;}
+}
+/* Project images */
+.project-gallery {
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.project-card {
+    display: none; /* hide all by default */
+    background: linear-gradient(145deg, #0b1d3a, #0a2869);
+    border: 2px solid gold;
+    border-radius: 15px;
+    padding: 20px;
+    color: gold;
+    text-align: center;
+    box-shadow: 0 0 15px rgb(9, 26, 119);
+    transition: 0.5s;
+}
+
+.project-card.active {
+    display: block;
+}
+
+.project-card img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+/* ===== PROJECT SLIDESHOW ===== */
+.project-gallery {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.project-card {
+    display: none;
+    background: linear-gradient(145deg, #0b1d3a,    #28224b);
+    border: 2px solid gold;
+    border-radius: 15px;
+    padding: 20px;
+    color: gold;
+    text-align: center;
+    box-shadow: 0 0 15px rgb(226, 230, 18);
+}
+
+.project-card.active {
+    display: block;
+}
+
+/* Images */
+.project-card img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Fade animation */
+.fade {
+    animation: fadeEffect 1.5s;
+}
+
+@keyframes fadeEffect {
+    from { opacity: 0.3; }
+    to { opacity: 1; }
+}
+.project-card {
+    display: block; /* show all */
+}
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+/* ===== TRAVEL GALLERY ===== */
+/* Container for each gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 40px; /* space between galleries */
+}
+
+/* Each picture card */
+.gallery-card {
+    background: linear-gradient(145deg, #0b1d3a, #00ccff);
+    border: 2px solid gold;
+    border-radius: 12px;
+    padding: 5px;
+    box-shadow: 0 0 10px cyan;
+    transition: 0.3s;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 120px; /* landscape size */
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Hover effect */
+.gallery-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px gold;
+}
+
+/* Titles */
+#travel h2 {
+    color: gold;
+    margin-bottom: 15px;
+    text-align: center; /* align left for section feel */
+    font-size: 28px;
+}
+
+/* ===== TRAVEL video ===== */
+.video-container video {
+    width: 80%;
+    max-width: 800px;
+    border: 3px solid gold;
+    border-radius: 15px;
+    box-shadow: 0 0 20px cyan;
+    display: block;
+    margin: 20px auto;
+}
+
+/* ===socials===*/
+/* Container for all social cards */
+.social-container {
+    display: flex;
+    justify-content: center;   /* center the cards horizontally */
+    gap: 40px;                 /* space between Facebook and Instagram */
+    margin: 20px 0;
+}
+
+/* Each social card */
+.social-card {
+    display: flex;
+    flex-direction: column;    /* image on top, button below */
+    align-items: center;
+    gap: 10px;                 /* space between image and button */
+}
+
+/* Social icons */
+.social-card img {
+    width: 600px;               /* adjust size as needed */
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;       /* optional rounded corners */
+    box-shadow: 0 0 10px cyan; /* glow effect */    
+    transition: 0.3s;
+}
+
+.social-card img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px gold;
+}
+
+/* Buttons */
+.social-card button {
+    padding: 8px 20px;
+    background: gold;
+    border: none;
+    border-radius: 8px;
+    color: #0b1d3a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-card button:hover {
+    background: cyan;
+    color: gold;
+    box-shadow: 0 0 15px gold;
+}
+
+/*=== Spiritual section text ===*/
+.spiritual-text {
+    text-align: center;       
+    color: gold;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Container for all spiritual pictures */
+.spiritual-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 50px;
+}
+
+/* Each picture card */
+.spiritual-card {
+    background: linear-gradient(145deg, #0b1d3a, #00ccff);
+    border: 2px solid gold;
+    border-radius: 12px;
+    padding: 5px;
+    box-shadow: 0 0 10px cyan;
+    transition: 0.3s;
+    text-align: center; /* center text below image */
+}
+
+/* Images inside card */
+.spiritual-card img {
+    width: 200;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Hover effect */
+.spiritual-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px gold;
+}
+
+/* Clickable text links */
+.spiritual-card .spiritual-link {
+    display: block;
+    margin-top: 8px;
+    color: gold;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.spiritual-card .spiritual-link:hover {
+    color: cyan;
+    text-shadow: 0 0 5px gold;
+}

@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hyacinth Shaina P. Tan | Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+        body {
+            margin: 0;
+            font-family: 'Trebuchet MS', sans-serif;
+            background: linear-gradient(180deg, #0b1d3a, #000814);
+            color: gold;
+            overflow-x: hidden;
+        }
+
+  
+        .stars {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/stardust.png');
+            animation: moveStars 60s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes moveStars {
+            from {background-position: 0 0;}
+            to {background-position: 10000px 5000px;}
+        }
+
+        nav {
+            display: none; /* hide nav because we use interactive buttons */
+        }
+      
+
+        .section {
+            display: none; /* hide all sections by default */
+            padding: 60px 20px;
+            text-align: center;
+            min-height: 100vh;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        h2 {
+            color: #ffd60a;
+            font-size: 35px;
+        }
+
+        .home-image img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid gold;
+            box-shadow: 0 0 25px gold;
+            object-fit: cover;
+        }
+
+        .home-box-container {
+            margin-top: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .home-box {
+            display: none;
+            background: linear-gradient(145deg, #16213e, #000814);
+            border: 2px solid gold;
+            border-radius: 15px;
+            padding: 20px;
+            color: gold;
+            text-align: justify;
+            font-size: 16px;
+            box-shadow: 0 0 15px gold;
+        }
+
+        .home-box.active {
+            display: block;
+        }
+
+        .buttons {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .buttons button {
+            padding: 10px 25px;
+            margin: 5px;
+            background: gold;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .buttons button:hover {
+            background: #00ccff;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .skill {
+            width: 120px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(145deg, #91af0c, #16213e);
+            border-radius: 15px;
+            border: 2px solid gold;
+            font-weight: bold;
+            font-size: 18px;
+            color: gold;
+            transition: 0.4s;
+            text-align: center;
+        }
+
+        .skill:hover {
+            transform: scale(1.1);
+            background: rgb(0, 204, 255);
+            color: black;
+        }
+
+        .project-card {
+            background: rgba(255, 215, 0, 0.1);
+            border: 2px solid gold;
+            margin: 20px auto;
+            padding: 30px;
+            width: 60%;
+            border-radius: 20px;
+            transition: 0.4s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 20px gold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #001d3d;
+        }
+    </style>
+</head>
+<body>
+    <div class="stars"></div>
+
+    <!-- ===== HOME SECTION ===== -->
+    <section id="home" class="section active">
+        <div class="home-image">
+            <img src="image.png" alt="My Picture">
+        </div>
+        <h2>ALL ABOUT ME</h2>
+        <p>Hyacinth Shaina P. Tan</p>
+
+        <div class="home-box-container">
+            <div class="home-box active">
+                <strong>INTRODUCTION:</strong> Good day! My name is Hyacinth Shaina P. Tan. I am 20 years old, born on October 30, 2005, and I currently live in Blk. 18, San Andres, Cainta, Rizal. I am the eldest in our family and I have two younger siblings.
+            </div>
+
+            <div class="home-box">
+                <strong>HOBBIES:</strong> I enjoy crocheting, playing the guitar, diamond painting, painting, and solving the Rubik’s Cube. These hobbies help me relax and improve patience.
+            </div>
+
+            <div class="home-box">
+                <strong>WHY I CHOOSE BSIT?:</strong> I chose BSIT because I am interested in technology and solving problems. I want to learn programming and digital systems to build a successful career.
+            </div>
+
+            <div class="buttons">
+                <button onclick="prevHomeBox()">Previous</button>
+                <button onclick="nextHomeBox()">Next</button>
+            </div>
+        </div>
+        
+         <div class="project-card fade">
+            <img src="family(16).png" alt="Project 2">
+            <h3>MY FAMILY</h3>
+            <p>My family is the most caring and funniest group of people I know. We love to travel together and turn every trip into a memory full of laughter and stories. They are always there for me in both my ups and downs, supporting me, encouraging me, and reminding me that I am never alone. With them, life feels lighter, happier, and full of love.</p>
+        </div>
+                
+         <div class="project-card fade">
+            <img src="family 2 (17).png" alt="Project 2">
+            <h3>MY SECOND FAMILY</h3>
+            <p>My second family may not be related to me by blood, but they hold a very special place in my heart. They are always there for me through my happiest moments and my hardest days, offering love, care, and support without question. With them, I feel accepted, understood, and never alone. They have shown me that family is not only about blood, but about the people who choose to stay, care, and love you as their own. I am truly grateful to have them in my life, and I will always consider them my family.</p>
+        </div>
+
+        <div class="buttons">
+            <button onclick="prevSection()">Previous Section</button>
+            <button onclick="nextSection()">Next Section</button>
+        </div>
+    </section>
+
+     <!-- ===== PROJECTS SECTION ===== -->
+      
+<section id="projects" class="section">
+    <h2>MY ARTWORKS</h2>
+
+    <div class="project-gallery">
+        <div class="project-card active fade">
+            <img src="image (2).png" alt="Project 1">
+            <h3>STARRY NIGHT DIAMOND PAINTING</h3>
+            <p>this painting took me over 1 week to finish and im currently doing greatwave of kanagawa hehe</p>
+        </div>
+
+        <div class="project-card fade">
+            <img src="image (3).png" alt="Project 2">
+            <h3>STARRY NIGHT CROCHET</h3>
+            <p>i always wanted to try diffent area of crocheting so this is my first ever tapestry and im currently working on my great wave of kanagawa tapestry, this 2 are my favorite</p>
+        </div>
+
+        <div class="project-card fade">
+            <img src="image (4).png" alt="Project 3">
+            <h3>GREAT WAVE OF KANAGAWA PAINTING ON GUITAR</h3>
+            <p>my sister and i thought it was a great idea to paint my guitar and indeed it was</p>
+        </div>
+
+         <div class="project-card fade">
+            <img src="image (5).png" alt="Project 3">
+            <h3>CONTEMPRARY ART</h3>
+            <p>this painting i made way back when i was in my senior high school and this 2 painting is my favorite so i was thinking to combined them together</p>
+        </div>
+        
+         <div class="project-card fade">
+            <img src="image (6).png" alt="Project 3">
+            <h3>JELLYFISH INSPIRED BAG</h3>
+            <p>this is my first ever crochet bag and as you can see it also have jellyfish keychain on it. im really proud of it</p>
+        </div>
+        
+         <div class="project-card fade">
+            <img src="image (7).png" alt="Project 3">
+            <h3>TOP CROCHET</h3>
+            <p>its not too obvious that blue is my favorite color rigth? lol, this is also my first ever top i made and it almost toook me 2 weeks to make. love it </p>
+        </div>
+        
+         <div class="project-card fade">
+            <img src="image (8).png" alt="Project 3">
+            <h3>JELLYFISH</h3>
+            <p>im literally obsessed with jelly fish, because it reminds me of peace and immortallity </p>
+        </div>
+        
+         <div class="project-card fade">
+            <img src="image (9).png" alt="Project 3">
+            <h3>JELLYFISH (2) </h3>
+            <p>another jellyfish, this 2 jellyfish isn't just my painting, there's a bunch of painting i have but this 2 are cute</p>
+        </div>
+        
+         <div class="project-card fade">
+            <img src="image (10).png" alt="Project 3">
+            <h3>DOME OF NATIONAL CONGRESS PAINTING</h3>
+            <p>in this Painting i wanted to make a structures using my watercolor and i think its not that bad lol</p>
+        </div>
+                
+         <div class="project-card fade">
+            <img src="image (11).png" alt="Project 3">
+            <h3>CHIBI INSPIRED BY ME</h3>
+            <p>this is also my first chibi i made, and i think it took me 3 days to make, i forgot honestly but this one is pretty easy to make than the tapestry one hehehe </p>
+        </div>
+                
+         <div class="project-card fade">
+            <img src="image (12).png" alt="Project 3">
+            <h3>HAIR CLIP CROCHET</h3>
+            <p>before, we have a small bussines and it's all about crochet that runs by me and my sister. we stop selling crochet because life gets busy </p>
+        </div>
+                        
+         <div class="project-card fade">
+            <img src="image (13).png" alt="Project 3">
+            <h3>HEAD BAND CROCHCET</h3>
+            <p>we also sell this crochet before along with bandana and bag that is costume made, sadly i cant find more items that we sell before but this are some that e sell</p>
+        </div>
+                        
+         <div class="project-card fade">
+            <img src="image (14).png" alt="Project 3">
+            <h3>SNAKE</h3>
+            <p>i really want to try the acrylic pen that my friend have, we've try it and also he teach me how to place the shadow and lighting when it comes to painting </p>
+        </div>
+                        
+         <div class="project-card fade">
+            <img src="image (15).png" alt="Project 3">
+            <h3>MEDUSA HEAD</h3>
+            <p>this sculpture is really tough to make and it almost took me about a month. In this sculpture it also have red background that i painted on 1/2 illustration board. this sculpture is one of my project when i was in grade 12 </p>
+        </div>
+                        
+         <div class="project-card fade">
+            <img src="image (18).png" alt="Project 3">
+            <h3>BONUS-RUBIK'S CUBE</h3>
+            <p>im trying to collect different kind of rubiks but so far i only have the mirror cube and the 3x3 rubik's cube </p>
+        </div>
+
+    
+    </div>
+
+    <!-- Section navigation -->
+    <div class="buttons">
+        <button onclick="prevSection()">Previous Section</button>
+        <button onclick="nextSection()">Next Section</button>
+    </div>
+</section>
+
+<!-- ===== TRAVEL ===== -->
+<section id="travel" class="section">
+    <h1>TRAVEL WITH FAMILY</h1>
+    <!-- First gallery -->
+    <h2>Lian, Batanggas</h2>
+    <div class="gallery">
+        <div class="gallery-card"><img src="lian (1).png" alt="Family 1"></div>
+        <div class="gallery-card"><img src="lian (2).png" alt="Family 2"></div>
+        <div class="gallery-card"><img src="lian (3).png" alt="Family 3"></div>
+        <div class="gallery-card"><img src="lian (4).png" alt="Family 1"></div>
+        <div class="gallery-card"><img src="lian (5).png" alt="Family 1"></div>
+        <div class="gallery-card"><img src="lian (6).png" alt="Family 1"></div>
+        <div class="gallery-card"><img src="lian (7).png" alt="Family 1"></div>
+        <div class="gallery-card"><img src="lian (8).png" alt="Family 1"></div>
+         <!-- Add more images -->
+    </div>
+
+    <!-- Second gallery -->
+    <h2>Lobo, Batanggas</h2>
+    <div class="gallery">
+        <div class="gallery-card"><img src="lobo (1).png" alt="Travel 1"></div>
+        <div class="gallery-card"><img src="lobo (2).png" alt="Travel 2"></div>
+        <div class="gallery-card"><img src="lobo (3).png" alt="Travel 3"></div>
+        <!-- Add more images -->
+    </div>
+
+    <!-- Third gallery -->
+    <h2>Morong, Bataan</h2>
+    <div class="gallery">
+        <div class="gallery-card"><img src="bataan1.png" alt="Event 1"></div>
+        <div class="gallery-card"><img src="bataan2.png" alt="Event 2"></div>
+        <div class="gallery-card"><img src="bataan4.png" alt="Event 3"></div>
+        <div class="gallery-card"><img src="bataan5.png" alt="Event 3"></div>
+        <div class="gallery-card"><img src="bataan6.png" alt="Event 3"></div>
+        <!-- Add more images -->
+    </div>
+
+      <!-- fourth gallery -->
+    <h2>Lemery, Batanggas</h2>
+    <div class="gallery">
+        <div class="gallery-card"><img src="lemery1.png" alt="Event 1"></div>
+        <div class="gallery-card"><img src="lemery2.png" alt="Event 2"></div>
+        <div class="gallery-card"><img src="lemery3.png" alt="Event 3"></div>
+        <div class="gallery-card"><img src="lemery4.png" alt="Event 2"></div>
+        <div class="gallery-card"><img src="lemery5.png" alt="Event 3"></div>
+        <!-- Add more images -->
+    </div>
+     <!-- fourth gallery -->
+    <h2>Tanay, Rizal</h2>
+    <div class="gallery">
+        <div class="gallery-card"><img src="tanay1.png" alt="Event 1"></div>
+        <div class="gallery-card"><img src="tanay2.png" alt="Event 2"></div>
+        <div class="gallery-card"><img src="tanay3.png" alt="Event 3"></div>
+        <div class="gallery-card"><img src="tanay4.png" alt="Event 2"></div>
+        <div class="gallery-card"><img src="tanay5.png" alt="Event 3"></div>
+        <!-- Add more images -->
+    </div>
+
+    <div class="buttons">
+        <button onclick="prevSection()">Previous Section</button>
+        <button onclick="nextSection()">Next Section</button>
+    </div>
+</section>
+
+<!-- ===== VIDEO SECTION ===== -->
+<section id="video" class="section">
+    <h2>MY HOMIES</h2>
+    <p>summary of our travel and bonding with friends</p>
+
+    <div class="video-container">
+        <video controls>
+            <source src="friends.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <div class="buttons">
+        <button onclick="prevSection()">Previous Section</button>
+        <button onclick="nextSection()">Next Section</button>
+    </div>
+</section>
+
+<!-- ===== SPIRITUALITY  ===== -->
+   <section id="spiritual" class="section">
+    <h2>MY SPIRITUALITY</h2>
+    
+    <h3>Introduction:</h3>
+    <p class="spiritual-text">
+        We are a group of students who are Jehovah’s Witnesses, active in the Cainta, Rizal community and beyond. 
+        As members of this global religious organization, we are united by our faith in Jehovah God and our commitment to sharing biblical teachings with others.
+    </p>
+    
+    <h3>Our Mission to Share Information </h3>
+    <p class="spiritual-text">
+      Just as we would share valuable knowledge or helpful resources with our peers, we feel compelled to pass on what we have learned from the Bible. Many people have limited or no understanding of who Jehovah is or what the scriptures teach about life’s purpose and future prospects.
+    To address this, we engage in door-to-door ministry within our local area and occasionally travel to communities where awareness of these teachings is low. Our goal is not to impose beliefs, but to offer information that we believe can bring meaning, hope, and practical guidance to people’s lives.
+    </p>
+
+    <h3>Our Approach </h3>
+    <p class="spiritual-text">
+        We conduct our ministry with respect for personal beliefs and boundaries. If someone is not interested in our message, we thank them for their time and move forward courteously. For those who wish to learn more, we offer free, flexible Bible study sessions – which can be arranged at convenient locations such as schools, community spaces, or homes – tailored to each person’s pace of learning.
+     As students navigating academic demands and life transitions, we have found that our faith provides clarity and stability. We are dedicated to sharing this positive perspective with others in a thoughtful, respectful manner.
+    </p>
+    <!-- Pictures gallery -->
+    <div class="spiritual-gallery">
+        <!-- First picture -->
+        <div class="spiritual-card">
+            <img src="jw1.png" alt="Spiritual Event 1">
+            <a href="https://www.jw.org" target="_blank" class="spiritual-link">Visit JW.org</a>
+        </div>
+
+        <!-- Second picture -->
+        <div class="spiritual-card">
+
+            <img src="jw2.png" alt="Spiritual Event 2">
+            <a href="https://www.jw.org/en/jehovahs-witnesses/" target="_blank" class="spiritual-link">Meeting Info</a>
+        </div>
+    </div>
+
+    <!-- Navigation buttons -->
+    <div class="buttons">
+        <button onclick="prevSection()">Previous Section</button>
+        <button onclick="nextSection()">Next Section</button>
+    </div>
+</section>
+
+
+   <!-- ===== ABOUT SECTION ===== -->
+<section id="about" class="section">
+    <h2>My Social</h2>
+    <p>this are my active social media</p>
+
+    <div class="social-container">
+        <!-- Facebook -->
+        <div class="social-card">
+            <img src="fb.png" alt="Facebook">
+            <a href="https://www.facebook.com/hyacinthshaina.tan.5" target="_blank">
+                <button>Facebook</button>
+            </a>
+        </div>
+
+        <!-- Instagram -->
+        <div class="social-card">
+            <img src="ig.png" alt="Instagram">
+            <a href="https://www.instagram.com/hi.yacinth_/" target="_blank">
+                <button>Instagram</button>
+            </a>
+        </div>
+    </div>
+
+    <!-- Section navigation -->
+    <div class="buttons">
+        <button onclick="prevSection()">Previous Section</button>
+        <button onclick="nextSection()">Next Section</button>
+    </div>
+</section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <p>Email: tanhyacinthshaina@gmail.com</p>
+        <div class="buttons">
+            <button onclick="prevSection()">Previous Section</button>
+            <button onclick="nextSection()">Next Section</button>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2026 Hyacinth Shaina P. Tan | Starry Night Inspired</p>
+    </footer>
+
+    <script>
+        // ===== ALL SECTIONS NEXT/PREV =====
+        const sections = document.querySelectorAll(".section");
+        let currentSection = 0;
+
+        function showSection(index) {
+            sections.forEach(sec => sec.classList.remove("active"));
+            sections[index].classList.add("active");
+        }
+
+        function nextSection() {
+            currentSection++;
+            if(currentSection >= sections.length) currentSection = 0;
+            showSection(currentSection);
+        }
+
+        function prevSection() {
+            currentSection--;
+            if(currentSection < 0) currentSection = sections.length - 1;
+            showSection(currentSection);
+        }
+
+        // ===== HOME BOX SLIDES =====
+        const homeBoxes = document.querySelectorAll("#home .home-box");
+        let currentHomeBox = 0;
+
+        function showHomeBox(index) {
+            homeBoxes.forEach(box => box.classList.remove("active"));
+            homeBoxes[index].classList.add("active");
+        }
+
+        function nextHomeBox() {
+            currentHomeBox++;
+            if(currentHomeBox >= homeBoxes.length) currentHomeBox = 0;
+            showHomeBox(currentHomeBox);
+        }
+
+        function prevHomeBox() {
+            currentHomeBox--;
+            if(currentHomeBox < 0) currentHomeBox = homeBoxes.length - 1;
+            showHomeBox(currentHomeBox);
+        }
+    </script>
+</body>
+</html>
